@@ -1,101 +1,107 @@
-<!doctype html>
-<html lang="ta">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#071b3a">
-<title>AK Tours and Travels | Cab Booking</title>
-<style>
-:root{--navy:#071b3a;--blue:#123b70;--gold:#e8b84b;--cream:#fffaf0;--ink:#182337;--muted:#637087}
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Noto Sans Tamil",sans-serif;color:var(--ink);background:#f5f7fb;line-height:1.55}
-header{background:linear-gradient(120deg,var(--navy),var(--blue));color:white;padding:18px 6%;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
-.brand{font-weight:800;letter-spacing:.5px;font-size:1.15rem}.brand span{color:var(--gold)}
-nav a{color:white;text-decoration:none;margin-left:18px;font-size:.95rem}
-.hero{padding:64px 6%;background:linear-gradient(110deg,rgba(7,27,58,.96),rgba(18,59,112,.86)),url('https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=1800&q=80') center/cover;color:white}
-.hero h1{font-size:clamp(2rem,5vw,3.6rem);line-height:1.12;max-width:760px;margin:0 0 14px}.hero p{max-width:650px;color:#e9eef7;font-size:1.08rem}
-.btn{display:inline-block;background:var(--gold);color:#17233a;text-decoration:none;font-weight:800;padding:12px 20px;border-radius:9px;border:0;cursor:pointer}
-section{padding:42px 6%;max-width:1200px;margin:auto}.section-title{font-size:1.8rem;color:var(--navy);margin:0 0 8px}.sub{color:var(--muted);margin:0 0 24px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
-.card{background:white;border:1px solid #e5eaf1;border-radius:15px;padding:20px;box-shadow:0 5px 18px #0b21400c}
-.car-icon{font-size:2rem}.card h3{margin:8px 0 4px;color:var(--navy)}.card p{margin:0;color:var(--muted)}
-.booking{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
-form{background:white;border-radius:16px;padding:22px;box-shadow:0 8px 28px #0b214012}
-label{display:block;font-weight:650;margin:11px 0 5px}input,select,textarea{width:100%;padding:12px;border:1px solid #cbd4e1;border-radius:8px;font:inherit;background:#fff}
-textarea{min-height:85px;resize:vertical}.full{grid-column:1/-1}.hint{font-size:.9rem;color:var(--muted)}
-.routes{display:flex;gap:9px;flex-wrap:wrap}.route{background:#fff;border:1px solid #e4eaf2;border-radius:999px;padding:8px 13px}
-footer{background:var(--navy);color:#e8eef8;padding:25px 6%;text-align:center}footer a{color:var(--gold)}
-@media(max-width:700px){.booking{grid-template-columns:1fr}nav a{margin:0 12px 0 0}.hero{padding-top:48px;padding-bottom:48px}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AK Tours and Travels - comfortable and reliable cab bookings.">
+  <title>AK Tours and Travels</title>
+  <style>
+    :root{--navy:#071b3a;--blue:#123f78;--gold:#e7b84b;--light:#f5f7fb;--ink:#172338}
+    *{box-sizing:border-box} body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--light);line-height:1.55}
+    header{background:linear-gradient(120deg,var(--navy),var(--blue));color:#fff;padding:24px 18px;text-align:center}
+    .brand{font-size:clamp(27px,6vw,42px);font-weight:800;letter-spacing:1px;margin:0}
+    .tag{color:#f5d98c;margin:5px 0 0}
+    nav{display:flex;justify-content:center;gap:22px;flex-wrap:wrap;padding:12px;background:#fff;position:sticky;top:0;box-shadow:0 2px 10px #0001}
+    nav a{color:var(--navy);text-decoration:none;font-weight:700}
+    .hero{padding:55px 18px;text-align:center;background:linear-gradient(#071b3acc,#071b3acc),url('https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=1600&q=80') center/cover;color:white}
+    .hero h1{font-size:clamp(28px,6vw,44px);margin:0 0 10px}.hero p{max-width:650px;margin:0 auto 22px}
+    .btn{display:inline-block;background:var(--gold);color:#172338;padding:12px 22px;border-radius:7px;text-decoration:none;font-weight:800;border:0;cursor:pointer}
+    section{max-width:1050px;margin:auto;padding:38px 18px} h2{text-align:center;color:var(--navy);margin:0 0 22px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+    .card{background:white;border-radius:12px;padding:20px;box-shadow:0 4px 16px #10204012}
+    .card h3{margin:0 0 7px;color:var(--blue)} .vehicle-icon{font-size:35px}
+    .places{display:flex;justify-content:center;flex-wrap:wrap;gap:10px}
+    .places span{background:white;border:1px solid #e5eaf2;padding:9px 15px;border-radius:30px}
+    form{max-width:650px;margin:auto;background:white;padding:22px;border-radius:12px;box-shadow:0 4px 16px #10204012}
+    label{display:block;font-weight:700;margin:12px 0 5px} input,select,textarea{width:100%;padding:12px;border:1px solid #cbd4e2;border-radius:7px;font:inherit}
+    form button{width:100%;margin-top:18px;font-size:16px}
+    .contact{text-align:center;background:#eaf0f8;border-radius:12px;padding:22px}
+    footer{text-align:center;background:var(--navy);color:#fff;padding:18px}
+    @media(max-width:480px){nav{gap:13px}.hero{padding:42px 16px}}
+  </style>
 </head>
 <body>
-<header>
-  <div class="brand">✦ AK <span>TOURS AND TRAVELS</span></div>
-  <nav><a href="#vehicles">வண்டிகள்</a><a href="#booking">Booking</a><a href="#contact">தொடர்பு</a></nav>
-</header>
-<main>
-  <div class="hero">
-    <h1>உங்கள் பயணம் இனிதாகட்டும்!</h1>
-    <p>குடும்பப் பயணம், வெளியூர் பயணம் மற்றும் உள்ளூர் பயணங்களுக்கு கார் முன்பதிவு கோரிக்கையை WhatsApp மூலம் அனுப்புங்கள்.</p>
-    <a class="btn" href="#booking">வண்டி முன்பதிவு செய்யுங்கள்</a>
-  </div>
-
-  <section id="vehicles">
-    <h2 class="section-title">எங்கள் வண்டிகள்</h2>
-    <p class="sub">உங்கள் பயணத் தேவைக்கேற்ற வண்டியைத் தேர்வு செய்யுங்கள். கிடைக்கும் நிலை உறுதிப்படுத்தப்படும்.</p>
-    <div class="cards">
-      <article class="card"><div class="car-icon">🚙</div><h3>Toyota Rumion</h3><p>குடும்பம் மற்றும் நகரப் பயணங்களுக்கு</p></article>
-      <article class="card"><div class="car-icon">🚘</div><h3>Toyota Innova Crysta</h3><p>நீண்ட தூரம் மற்றும் குடும்பப் பயணங்களுக்கு</p></article>
-      <article class="card"><div class="car-icon">🚗</div><h3>Toyota Etios</h3><p>தனிப்பட்ட மற்றும் உள்ளூர் பயணங்களுக்கு</p></article>
-      <article class="card"><div class="car-icon">🚐</div><h3>Tavera</h3><p>குழுப் பயணங்களுக்கு</p></article>
+  <header>
+    <p class="brand">AK TOURS AND TRAVELS</p>
+    <p class="tag">Your Journey, Our Priority</p>
+  </header>
+  <nav>
+    <a href="#home">Home</a><a href="#vehicles">Our Vehicles</a><a href="#destinations">Destinations</a><a href="#booking">Book Now</a><a href="#contact">Contact</a>
+  </nav>
+  <main>
+    <div class="hero" id="home">
+      <h1>Travel Comfortably. Travel Safely.</h1>
+      <p>Book a comfortable ride for local trips, outstation travel, family journeys and more.</p>
+      <a class="btn" href="#booking">Book Your Ride</a>
     </div>
-  </section>
-
-  <section>
-    <h2 class="section-title">பயண இடங்கள்</h2>
-    <p class="sub">முன்பதிவு விசாரணைக்கு கிடைக்கக்கூடிய வழித்தடங்கள்:</p>
-    <div class="routes"><span class="route">சென்னை</span><span class="route">கோயம்புத்தூர்</span><span class="route">பெங்களூரு</span><span class="route">கொச்சி</span><span class="route">மூணாறு</span><span class="route">ஊட்டி</span><span class="route">கொடைக்கானல்</span></div>
-  </section>
-
-  <section id="booking">
-    <h2 class="section-title">Online Booking Request</h2>
-    <p class="sub">கீழே விவரங்களை நிரப்பி WhatsApp-ல் அனுப்புங்கள். உங்கள் கோரிக்கையைப் பார்த்து நாங்கள் தொடர்புகொள்வோம்.</p>
-    <div class="booking">
+    <section id="vehicles">
+      <h2>Our Vehicles</h2>
+      <div class="grid">
+        <article class="card"><div class="vehicle-icon">🚘</div><h3>Toyota Etios</h3><p>Comfortable travel for everyday trips.</p></article>
+        <article class="card"><div class="vehicle-icon">🚙</div><h3>Toyota Rumion</h3><p>A practical choice for family journeys.</p></article>
+        <article class="card"><div class="vehicle-icon">🚙</div><h3>Innova Crysta</h3><p>Spacious comfort for longer journeys.</p></article>
+        <article class="card"><div class="vehicle-icon">🚐</div><h3>Tavera</h3><p>A roomy option for group travel.</p></article>
+      </div>
+    </section>
+    <section id="destinations">
+      <h2>Popular Destinations</h2>
+      <div class="places">
+        <span>Chennai</span><span>Coimbatore</span><span>Bangalore</span><span>Kochi</span><span>Munnar</span><span>Ooty</span><span>Kodaikanal</span>
+      </div>
+    </section>
+    <section id="booking">
+      <h2>Send a Booking Request</h2>
       <form id="bookingForm">
-        <label for="name">உங்கள் பெயர் *</label><input id="name" required placeholder="பெயர்">
-        <label for="phone">தொடர்பு எண் *</label><input id="phone" required inputmode="tel" pattern="[0-9+\-\s]{8,15}" placeholder="உங்கள் மொபைல் எண்">
-        <label for="vehicle">வண்டி தேர்வு *</label>
-        <select id="vehicle" required><option value="">தேர்வு செய்யவும்</option><option>Toyota Rumion</option><option>Toyota Innova Crysta</option><option>Toyota Etios</option><option>Tavera</option><option>வேறு / ஆலோசனை தேவை</option></select>
-        <label for="date">பயணத் தேதி *</label><input id="date" type="date" required>
-        <label for="pickup">Pickup இடம் *</label><input id="pickup" required placeholder="எங்கிருந்து?">
-        <label for="drop">Drop இடம் *</label><input id="drop" required placeholder="எங்கே செல்ல வேண்டும்?">
-        <label for="message">கூடுதல் விவரம்</label><textarea id="message" placeholder="பயணிகள் எண்ணிக்கை, திரும்பும் தேதி போன்றவை"></textarea>
-        <div class="full"><button class="btn" type="submit">WhatsApp-ல் Booking Request அனுப்பு</button><p class="hint">இது Booking Request மட்டுமே; வண்டி மற்றும் கட்டணம் உறுதிசெய்த பிறகே முன்பதிவு உறுதியாகும்.</p></div>
+        <label for="name">Your Name</label><input id="name" name="name" required placeholder="Enter your name">
+        <label for="phone">Your Phone Number</label><input id="phone" name="phone" type="tel" required placeholder="Enter your phone number">
+        <label for="vehicle">Select Vehicle</label>
+        <select id="vehicle" name="vehicle" required>
+          <option value="">Choose a vehicle</option><option>Toyota Etios</option><option>Toyota Rumion</option><option>Innova Crysta</option><option>Tavera</option>
+        </select>
+        <label for="date">Travel Date</label><input id="date" name="date" type="date" required>
+        <label for="pickup">Pickup Location</label><input id="pickup" name="pickup" required placeholder="Enter pickup location">
+        <label for="drop">Drop Location</label><input id="drop" name="drop" required placeholder="Enter drop location">
+        <label for="message">Additional Details (Optional)</label><textarea id="message" name="message" rows="3" placeholder="Passengers or other details"></textarea>
+        <button class="btn" type="submit">Send Booking Request on WhatsApp</button>
       </form>
-      <aside class="card">
-        <h3>எப்படி Booking செய்வது?</h3>
-        <p>1. பயண விவரங்களை நிரப்புங்கள்.</p>
-        <p>2. WhatsApp பொத்தானை அழுத்துங்கள்.</p>
-        <p>3. உங்கள் WhatsApp-ல் செய்தி தயாராகும்; Send அழுத்தினால் எங்களுக்கு வரும்.</p>
-        <hr style="border:0;border-top:1px solid #e5eaf1;margin:18px 0">
-        <h3>AK Tours and Travels</h3>
-        <p>📞 95009 72994</p>
-        <p class="hint">கட்டணம், வண்டி கிடைக்கும் நிலை மற்றும் பயண விவரங்கள் தொலைபேசியில் உறுதிசெய்யப்படும்.</p>
-      </aside>
-    </div>
-  </section>
-</main>
-<footer id="contact">
-  <strong>AK TOURS AND TRAVELS</strong><br>
-  📞 <a href="tel:+919500972994">9500972994</a> · <a href="https://wa.me/919500972994">WhatsApp</a><br>
-  <small>உங்கள் பயணம் எங்களுடன் பாதுகாப்பாகவும் வசதியாகவும் அமையட்டும்.</small>
-</footer>
-<script>
-document.getElementById('bookingForm').addEventListener('submit',function(e){
-  e.preventDefault();
-  const v=id=>document.getElementById(id).value.trim();
-  const msg=`AK TOURS AND TRAVELS - Booking Request%0Aபெயர்: ${v('name')}%0Aதொடர்பு எண்: ${v('phone')}%0Aவண்டி: ${v('vehicle')}%0Aபயணத் தேதி: ${v('date')}%0APickup: ${v('pickup')}%0ADrop: ${v('drop')}%0Aகூடுதல் விவரம்: ${v('message')}`;
-  window.open('https://wa.me/919500972994?text='+msg,'_blank');
-});
-</script>
+    </section>
+    <section id="contact">
+      <div class="contact">
+        <h2>Contact AK Tours and Travels</h2>
+        <p>Call or WhatsApp: <strong>9500972994</strong></p>
+        <a class="btn" href="https://wa.me/919500972994">Chat on WhatsApp</a>
+      </div>
+    </section>
+  </main>
+  <footer>© <span id="year"></span> AK Tours and Travels. All rights reserved.</footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('bookingForm').addEventListener('submit', function(event) {
+      event.preventDefault();
+      const fields = ['name','phone','vehicle','date','pickup','drop','message'];
+      const values = Object.fromEntries(fields.map(id => [id, document.getElementById(id).value.trim()]));
+      const text = [
+        'AK TOURS AND TRAVELS - Booking Request',
+        'Name: ' + values.name,
+        'Phone: ' + values.phone,
+        'Vehicle: ' + values.vehicle,
+        'Travel Date: ' + values.date,
+        'Pickup: ' + values.pickup,
+        'Drop: ' + values.drop,
+        'Additional Details: ' + (values.message || 'None')
+      ].join('\n');
+      window.open('https://wa.me/919500972994?text=' + encodeURIComponent(text), '_blank');
+    });
+  </script>
 </body>
 </html>
